@@ -1,0 +1,6 @@
+{
+  "name": "Solutionmall International Playback Lab",
+  "description": "国际化视频播放与跨平台适配演示系统 — 交互式多语言字幕、画幅裁切、社交平台 UI Overlay、流媒体质量与全球交付适配实验室。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
